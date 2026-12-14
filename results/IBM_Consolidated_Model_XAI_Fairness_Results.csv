@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,LIME_Mean_Fidelity,LIME_SD_Fidelity,LIME_Mean_Consistency,Counterfactual_Success_Rate,Mean_Actionability,Mean_Sparsity,Mean_Changed_Features,Highly_Actionable_Proportion,Mean_Predicted_Rate_Difference,Mean_Recall_Difference,Mean_Selection_Rate_Ratio,Mean_Recall_Ratio,Mean_Actual_Rate_Difference
+Logistic Regression,0.7857,0.4,0.6809,0.4228,0.0342,0.9548,0.9375,0.9227,0.9799,1.0402,0.8454,0.2607,0.3076,0.4591,0.6618,0.1306
+Decision Tree,0.8435,0.5152,0.3617,0.1373,0.0412,0.8363,1.0,0.7257,1.0,1.0,0.4515,0.2016,0.323,0.2942,0.3815,0.1306
+Random Forest,0.8435,0.5238,0.234,0.5105,0.0547,0.9292,0.9048,0.9023,0.9219,1.1562,0.8047,0.1676,0.2843,0.2118,0.3011,0.1306
+XGBoost,0.8639,0.6842,0.2766,0.4256,0.0582,0.9605,0.8947,0.9115,0.9538,1.0923,0.8231,0.1241,0.342,0.2775,0.2753,0.1306
+Neural Network,0.7993,0.4032,0.5319,0.2967,0.0335,0.9094,1.0,0.9215,0.9765,1.0471,0.843,0.1845,0.2891,0.3537,0.4932,0.1306

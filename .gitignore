@@ -1,0 +1,27 @@
+# Data and sensitive materials
+datasets/*
+!datasets/README.md
+*.xlsx
+*.xls
+*.parquet
+*.joblib
+*.pkl
+*.pickle
+*.model
+*.jsonl
+# Local/intermediate outputs
+outputs/
+processed/
+models/
+*.log
+# Python/Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+.DS_Store
